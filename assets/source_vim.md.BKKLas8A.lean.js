@@ -1,0 +1,1 @@
+import{_ as t,o,c as i,a5 as a}from"./chunks/framework.DYW3_Sm4.js";const _=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"source/vim.md","filePath":"source/vim.md"}'),r={name:"source/vim.md"};function s(c,e,d,l,m,n){return o(),i("div",null,[...e[0]||(e[0]=[a("",4)])])}const f=t(r,[["render",s]]);export{_ as __pageData,f as default};

@@ -1,0 +1,1 @@
+import{_ as a,o as i,c as e,a5 as n}from"./chunks/framework.DYW3_Sm4.js";const d=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"node/babel.md","filePath":"node/babel.md"}'),l={name:"node/babel.md"};function t(p,s,r,h,b,k){return i(),e("div",null,[...s[0]||(s[0]=[n("",91)])])}const u=a(l,[["render",t]]);export{d as __pageData,u as default};

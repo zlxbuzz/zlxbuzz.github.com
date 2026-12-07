@@ -1,0 +1,1 @@
+import{_ as i,o as a,c as n,a5 as p}from"./chunks/framework.DYW3_Sm4.js";const g=JSON.parse('{"title":"数据响应式","description":"","frontmatter":{},"headers":[],"relativePath":"vue/data.md","filePath":"vue/data.md"}'),l={name:"vue/data.md"};function h(e,s,k,t,r,E){return a(),n("div",null,[...s[0]||(s[0]=[p("",33)])])}const y=i(l,[["render",h]]);export{g as __pageData,y as default};

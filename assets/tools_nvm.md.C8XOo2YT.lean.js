@@ -1,0 +1,1 @@
+import{_ as s,o as a,c as e,a5 as p}from"./chunks/framework.DYW3_Sm4.js";const b=JSON.parse('{"title":"nvm","description":"","frontmatter":{},"headers":[],"relativePath":"tools/nvm.md","filePath":"tools/nvm.md"}'),l={name:"tools/nvm.md"};function i(r,n,t,c,o,d){return a(),e("div",null,[...n[0]||(n[0]=[p("",10)])])}const u=s(l,[["render",i]]);export{b as __pageData,u as default};

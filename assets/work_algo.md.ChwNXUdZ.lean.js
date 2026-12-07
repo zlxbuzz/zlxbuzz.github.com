@@ -1,0 +1,1 @@
+import{_ as e,o as r,c as o,a5 as t}from"./chunks/framework.DYW3_Sm4.js";const u=JSON.parse('{"title":"算法学习","description":"","frontmatter":{},"headers":[],"relativePath":"work/algo.md","filePath":"work/algo.md"}'),l={name:"work/algo.md"};function h(n,a,i,d,p,s){return r(),o("div",null,[...a[0]||(a[0]=[t("",29)])])}const b=e(l,[["render",h]]);export{u as __pageData,b as default};

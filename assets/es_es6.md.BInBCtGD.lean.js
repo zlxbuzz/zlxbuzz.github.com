@@ -1,0 +1,1 @@
+import{_ as a,o as i,c as n,a5 as l}from"./chunks/framework.DYW3_Sm4.js";const c=JSON.parse('{"title":"概念","description":"","frontmatter":{},"headers":[],"relativePath":"es/es6.md","filePath":"es/es6.md"}'),p={name:"es/es6.md"};function e(h,s,t,k,r,E){return i(),n("div",null,[...s[0]||(s[0]=[l("",22)])])}const g=a(p,[["render",e]]);export{c as __pageData,g as default};

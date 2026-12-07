@@ -1,0 +1,1 @@
+import{_ as i,o as a,c as e,a5 as n}from"./chunks/framework.DYW3_Sm4.js";const E=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"vue/source.md","filePath":"vue/source.md"}'),t={name:"vue/source.md"};function p(h,s,r,l,k,d){return a(),e("div",null,[...s[0]||(s[0]=[n("",19)])])}const c=i(t,[["render",p]]);export{E as __pageData,c as default};

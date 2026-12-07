@@ -1,0 +1,1 @@
+import{_ as e,o as r,c as t,a5 as i}from"./chunks/framework.DYW3_Sm4.js";const b=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"work/read.md","filePath":"work/read.md"}'),o={name:"work/read.md"};function h(l,a,n,d,c,s){return r(),t("div",null,[...a[0]||(a[0]=[i("",14)])])}const q=e(o,[["render",h]]);export{b as __pageData,q as default};

@@ -1,0 +1,1 @@
+import{_ as e,o as t,c as r,a5 as o}from"./chunks/framework.DYW3_Sm4.js";const _=JSON.parse('{"title":"作用域","description":"","frontmatter":{},"headers":[],"relativePath":"es/scope.md","filePath":"es/scope.md"}'),p={name:"es/scope.md"};function s(i,a,n,c,l,d){return t(),r("div",null,[...a[0]||(a[0]=[o("",14)])])}const m=e(p,[["render",s]]);export{_ as __pageData,m as default};

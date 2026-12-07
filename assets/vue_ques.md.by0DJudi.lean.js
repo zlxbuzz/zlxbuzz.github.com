@@ -1,0 +1,1 @@
+import{_ as a,o as n,c as e,a5 as p}from"./chunks/framework.DYW3_Sm4.js";const b=JSON.parse('{"title":"","description":"","frontmatter":{},"headers":[],"relativePath":"vue/ques.md","filePath":"vue/ques.md"}'),i={name:"vue/ques.md"};function l(t,s,r,c,o,u){return n(),e("div",null,[...s[0]||(s[0]=[p("",2)])])}const m=a(i,[["render",l]]);export{b as __pageData,m as default};

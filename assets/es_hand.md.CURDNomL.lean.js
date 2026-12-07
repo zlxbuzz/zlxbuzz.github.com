@@ -1,0 +1,1 @@
+import{_ as i,o as a,c as n,a5 as l}from"./chunks/framework.DYW3_Sm4.js";const g=JSON.parse('{"title":"手写代码","description":"","frontmatter":{},"headers":[],"relativePath":"es/hand.md","filePath":"es/hand.md"}'),p={name:"es/hand.md"};function h(k,s,e,t,r,E){return a(),n("div",null,[...s[0]||(s[0]=[l("",18)])])}const y=i(p,[["render",h]]);export{g as __pageData,y as default};

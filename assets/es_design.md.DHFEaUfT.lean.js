@@ -1,0 +1,1 @@
+import{_ as e,o as l,c as i,a5 as r}from"./chunks/framework.DYW3_Sm4.js";const u=JSON.parse('{"title":"设计模式","description":"","frontmatter":{},"headers":[],"relativePath":"es/design.md","filePath":"es/design.md"}'),o={name:"es/design.md"};function t(n,a,h,d,p,s){return l(),i("div",null,[...a[0]||(a[0]=[r("",38)])])}const m=e(o,[["render",t]]);export{u as __pageData,m as default};
