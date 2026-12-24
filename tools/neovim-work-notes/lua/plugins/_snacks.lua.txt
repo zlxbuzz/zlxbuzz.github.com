@@ -1,0 +1,56 @@
+-- 插件集合snack
+vim.pack.add({
+	{ src = "https://github.com/folke/snacks.nvim" },
+})
+
+require("snacks").setup({
+	dashboard = {
+		enabled = true,
+		preset = {
+			keys = {
+				{ icon = "󰈞 ", key = "f", desc = "Find files", action = ":lua Snacks.picker.smart()" },
+				{ icon = " ", key = "o", desc = "Find history", action = "lua Snacks.picker.recent()" },
+				{ icon = " ", key = "e", desc = "New file", action = ":enew" },
+				{ icon = " ", key = "o", desc = "Recent files", action = ":lua Snacks.picker.recent()" },
+				{ icon = "󰒲 ", key = "L", desc = "Lazy", action = ":Lazy", enabled = package.loaded.lazy ~= nil },
+				{
+					icon = "󰔛 ",
+					key = "P",
+					desc = "Lazy Profile",
+					action = ":Lazy profile",
+					enabled = package.loaded.lazy ~= nil,
+				},
+				{ icon = " ", key = "M", desc = "Mason", action = ":Mason", enabled = package.loaded.lazy ~= nil },
+				{ icon = " ", key = "q", desc = "Quit", action = ":qa" },
+			},
+			header = [[
+ __                                
+/\ \                               
+\ \ \____  __  __  ____    ____    
+ \ \ '__`\/\ \/\ \/\_ ,`\ /\_ ,`\  
+  \ \ \L\ \ \ \_\ \/_/  /_\/_/  /_ 
+   \ \_,__/\ \____/ /\____\ /\____\
+    \/___/  \/___/  \/____/ \/____/
+
+]],
+		},
+		sections = {
+			{ section = "header" },
+			{ icon = " ", title = "Keymaps", section = "keys", indent = 2, padding = 1 },
+			{ icon = " ", title = "Recent Files", section = "recent_files", indent = 2, padding = 1 },
+			{ icon = " ", title = "Projects", section = "projects", indent = 2, padding = 1 },
+			-- { section = "header" },
+			-- { icon = " ", title = "Keymaps", section = "keys", indent = 2, padding = 1 },
+		},
+	},
+})
+
+local Snacks = require("snacks")
+-- 快捷键
+local map = function(key, func, desc)
+	vim.keymap.set("n", key, func, { desc = desc })
+end
+map("<leader>ff", function()
+	Snacks.picker.smart({ filter = { cwd = true } })
+end, "Find files in current directory")
+map("<leader>be", Snacks.picker.recent, "Find recent file")

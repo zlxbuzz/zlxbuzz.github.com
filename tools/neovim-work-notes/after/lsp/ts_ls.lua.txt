@@ -1,0 +1,22 @@
+local mason = vim.env.MASON or vim.fs.joinpath(vim.fn.stdpath("data"), "mason")
+local vue_server = vim.fs.joinpath(mason, "packages", "vue-language-server", "node_modules", "@vue", "language-server")
+
+return {
+	init_options = {
+		plugins = {
+			{
+				name = "@vue/typescript-plugin",
+				location = vue_server,
+				languages = { "vue" },
+				configNamespace = "typescript",
+			},
+		},
+	},
+	filetypes = {
+		"vue",
+		"javascript",
+		"javascriptreact",
+		"typescript",
+		"typescriptreact",
+	},
+}

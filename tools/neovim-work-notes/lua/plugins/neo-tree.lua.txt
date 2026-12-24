@@ -1,0 +1,63 @@
+vim.pack.add({
+	{
+		src = "https://github.com/nvim-neo-tree/neo-tree.nvim",
+		version = vim.version.range("3"),
+	},
+	-- dependencies
+	"https://github.com/nvim-lua/plenary.nvim",
+	"https://github.com/MunifTanjim/nui.nvim",
+	-- optional, but recommended
+	"https://github.com/nvim-tree/nvim-web-devicons",
+})
+
+-- 打开目录
+vim.keymap.set("n", "<leader>e", "<Cmd>Neotree<CR>")
+
+-- 在 NUI 创建输入框和外层边框之前一起调整宽度。
+local popups = require("neo-tree.ui.popups")
+local popup_options = popups.popup_options
+popups.popup_options = function(title, min_width, options)
+	local opts = popup_options(title, min_width, options)
+	if title:match('^Move ".*" to:$') or title:match('^Copy ".*" to:$') then
+		opts.size = math.min(opts.size * 2, vim.o.columns - 2)
+		opts.position.col = math.min(0, vim.o.columns - vim.fn.screencol() - opts.size - 1)
+	end
+	return opts
+end
+
+require("neo-tree").setup({
+	event_handlers = {
+		{
+			event = "neo_tree_popup_input_ready",
+			handler = function(event)
+				local buf = event.bufnr
+				if not vim.api.nvim_buf_is_valid(buf) then
+					return
+				end
+				local line = vim.api.nvim_buf_get_lines(buf, 0, 1, false)[1]
+				if not line or not line:match("^%s*/") then
+					return
+				end
+				vim.keymap.set("i", "<Tab>", function()
+					return vim.fn.pumvisible() == 1 and "<C-n>" or "<C-x><C-f>"
+				end, { buffer = buf, expr = true, desc = "补全文件路径" })
+			end,
+		},
+	},
+	filesystem = {
+		window = {
+			mappings = {
+				["/"] = "none", -- 使用 Vim 原生搜索
+				["l"] = "open", -- l 键打开（可选）
+				["oa"] = "add",
+				["oc"] = { "copy", config = { show_path = "absolute" } },
+				["od"] = "delete",
+				["om"] = { "move", config = { show_path = "absolute" } },
+			},
+		},
+		filtered_items = {
+			-- 显示隐藏文件
+			visible = true,
+		},
+	},
+})
